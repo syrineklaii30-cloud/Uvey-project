@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Téléchargement PDF - Uvey</title>
+    <style>
+        /* Arrière-plan inspiré de Uvey.ai */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #E0F7FA, #B2EBF2); /* bleu clair */
+        }
+
+        /* Style du bouton */
+        .download-btn {
+            background-color: #00ACC1; /* couleur similaire à Uvey.ai */
+            color: white;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #00838F;
+        }
+
+        /* Conteneur centré */
+        .container {
+            text-align: center;
+        }
+
+        .container h1 {
+            margin-bottom: 30px;
+            color: #006064;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Téléchargez notre PDF</h1>
+        <a href="mon-document.pdf" download class="download-btn">Télécharger PDF</a>
+    </div>
+</body>
+</html>
